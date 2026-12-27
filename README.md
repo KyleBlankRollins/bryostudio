@@ -28,6 +28,8 @@ scripts/
     og-default.html   the link preview image's source: Daylight, the wordmark and the Mound
     render.sh         renders it to public/og-image.png with headless Chrome
 src/
+  assets/
+    pizza-ambulance/  the game's screenshots, resized and compressed by the build
   layouts/
     Base.astro        the shell of every page: head, header, footer
     Markdown.astro    Base for Markdown pages, from their frontmatter
