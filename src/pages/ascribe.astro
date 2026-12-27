@@ -1,10 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
 ---
-<Base title="Ascribe" description="Ascribe is documentation written as code and checked like code, made by Bryo Studio: free, open source, and built into a website, plain Markdown and JSON.">
+<Base title="Ascribe" description="Ascribe is a free, open source tool for writing documentation in Markdown. It finds what is broken as you type, then builds the website. Made by Bryo Studio.">
   <p class="eyebrow">Software by Bryo Studio</p>
   <h1>Ascribe</h1>
-  <p class="lede">Documentation written as code, checked like code, and built into a website, plain Markdown and JSON from the same files.</p>
+  <p class="lede">Write documentation in Markdown, find out what's broken as you type, and build the website from the same files.</p>
 
   <!-- SCREENSHOT SPOT: one picture of a page in the editor with a problem
        underlined, or of the built site, e.g. the one on ascribed-dev.com.
@@ -12,18 +12,19 @@ import Base from "../layouts/Base.astro";
 
   <h2>What it does</h2>
   <ul class="features">
-    <li>Write pages in Markdown, with a few directives for notes, steps, tabs and content that changes with the product or its version.</li>
-    <li>Check every link, include, phrase and code example as you type in VS Code, and again in CI, so the docs can't quietly break.</li>
-    <li>Build one set of files into a website with Astro, a plain Markdown copy of every page for AI assistants, and JSON.</li>
-    <li>Review a change to the docs as the pages a reader will see, not as a diff of Markdown.</li>
-    <li>Give AI coding agents the same checks, so what they write is held to the same rules as what you write.</li>
+    <li><strong>Catches mistakes early.</strong> Broken links, missing headings and undeclared names are errors in VS Code as you type, and again in CI.</li>
+    <li><strong>Keeps examples true.</strong> Code examples are read from the code's own files, so they change when the code does.</li>
+    <li><strong>Lets you write it once.</strong> Reuse a passage or a product name across pages, show each platform's version in tabs, and build every release line from one source.</li>
+    <li><strong>Shows changes as pages.</strong> Review a pull request as the pages a reader will see, with what changed marked, not as a diff of Markdown.</li>
+    <li><strong>Holds AI agents to the same rules.</strong> A coding agent gets your project's rules and the same checks you do.</li>
+    <li><strong>Lets you leave.</strong> Your pages are Markdown files, the build gives you a plain Markdown copy of every one, and Ascribe hosts nothing.</li>
   </ul>
 
   <h2>Why a small studio makes a docs tool</h2>
-  <p>Documentation drifts from the software it describes, one small change at a time, and nobody notices until a reader follows it into a wall. Ascribe treats docs the way code is treated, so the drift is caught where it starts. It is grown the way everything here is: slowly, a release at a time, with care.</p>
+  <p>Documentation drifts from the software it describes, one small change at a time, and nobody notices until a reader follows it into a wall. Programmers have had editors that catch their mistakes for decades. Ascribe gives people who write documentation the same help, so the drift is caught where it starts.</p>
 
   <h2>Get it</h2>
-  <p>Ascribe has its own site, with its documentation, its install steps and its changelog.</p>
+  <p>Ascribe has its own site, with install steps, documentation and a changelog. It's still before version 1.0, so pin the version you install.</p>
   <p><a class="button" href="https://ascribed-dev.com">Visit ascribed-dev.com</a></p>
   <ul>
     <li>The source, and every release: <a href="https://github.com/ascribed-dev/ascribe">github.com/ascribed-dev/ascribe</a></li>

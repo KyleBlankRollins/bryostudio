@@ -12,7 +12,7 @@ description: "Ascribe collects nothing: what it sends, when you run something th
   <p>In short: Ascribe collects nothing. It has no telemetry, no crash reports and no account, calls no AI service, and sends nothing to Bryo Studio. It reaches the network only when you run something that needs it, and only to the services you point it at.</p>
 </div>
 
-This policy covers Ascribe, made by Bryo Studio (“we”, “us”): the `ascribe` command, the Ascribe extension for VS Code, the `@ascribed` packages on npm, and the website [ascribed-dev.com](https://ascribed-dev.com). The [Bryo Studio privacy policy](/privacy/) covers this website.
+This policy covers Ascribe, made by Bryo Studio, which is one person (“I”, “me”): the `ascribe` command, the Ascribe extension for VS Code, the `@ascribed` packages on npm, and the website [ascribed-dev.com](https://ascribed-dev.com). The [Bryo Studio privacy policy](/privacy/) covers this website.
 
 ## What leaves your computer
 
@@ -69,7 +69,7 @@ Ascribe’s documentation says more in [What’s sent where](https://ascribed-de
 
 ## The website
 
-[ascribed-dev.com](https://ascribed-dev.com) sets no cookies and runs no analytics or tracking. It is hosted by **Netlify**, whose servers, like any web server, see your IP address and browser details when you visit, and keep short-lived logs for running the service and keeping it secure. We do not use these logs to identify visitors.
+[ascribed-dev.com](https://ascribed-dev.com) sets no cookies and runs no analytics or tracking. It is hosted by **Netlify**, whose servers, like any web server, see your IP address and browser details when you visit, and keep short-lived logs for running the service and keeping it secure. I do not use these logs to identify visitors.
 
 ## Questions
 
